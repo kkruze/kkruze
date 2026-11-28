@@ -7,19 +7,13 @@
 <h2 align="center">Tech stack</h2>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&amp;logo=amazonecs&amp;logoColor=white" alt="AWS">
+  <img src="https://img.shields.io/badge/AWS-FF9900?style=for-the-badge" alt="AWS">
   <img src="https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&amp;logo=terraform&amp;logoColor=white" alt="Terraform">
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&amp;logo=docker&amp;logoColor=white" alt="Docker">
   <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&amp;logo=githubactions&amp;logoColor=white" alt="GitHub Actions">
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&amp;logo=linux&amp;logoColor=black" alt="Linux">
   <img src="https://img.shields.io/badge/NGINX-009639?style=for-the-badge&amp;logo=nginx&amp;logoColor=white" alt="NGINX">
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/ECS%20Fargate-FF9900?style=for-the-badge&amp;logo=amazonecs&amp;logoColor=white" alt="ECS Fargate">
-  <img src="https://img.shields.io/badge/CloudWatch-D13212?style=for-the-badge&amp;logo=amazoncloudwatch&amp;logoColor=white" alt="CloudWatch">
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="Git">
-  <img src="https://img.shields.io/badge/Trivy-1904DA?style=for-the-badge&amp;logo=trivy&amp;logoColor=white" alt="Trivy">
 </p>
 
 <p align="center"><strong>Also used on AWS:</strong> ECR, VPC, Application Load Balancer, Route 53, ACM, and S3</p>
