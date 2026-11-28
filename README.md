@@ -15,6 +15,17 @@
   <img src="https://img.shields.io/badge/NGINX-009639?style=for-the-badge&amp;logo=nginx&amp;logoColor=white" alt="NGINX">
 </p>
 
+<p align="center">
+  <img src="https://img.shields.io/badge/ECS%20Fargate-FF9900?style=for-the-badge&amp;logo=amazonecs&amp;logoColor=white" alt="ECS Fargate">
+  <img src="https://img.shields.io/badge/CloudWatch-D13212?style=for-the-badge&amp;logo=amazoncloudwatch&amp;logoColor=white" alt="CloudWatch">
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="Git">
+  <img src="https://img.shields.io/badge/Trivy-1904DA?style=for-the-badge&amp;logo=trivy&amp;logoColor=white" alt="Trivy">
+</p>
+
+<p align="center"><strong>Also used on AWS:</strong> ECR, VPC, Application Load Balancer, Route 53, ACM, and S3</p>
+
+<p align="center"><strong>Currently practicing:</strong> Kubernetes workloads and services with Kind</p>
+
 ## Featured project · IT-Tools on AWS ECS
 
 I deployed IT-Tools on **ECS Fargate** in private subnets behind an HTTPS Application Load Balancer. The GitHub Actions pipeline authenticates to AWS with **OIDC**, builds and scans the Docker image, pushes it to ECR, applies Terraform, and verifies the deployed service.
